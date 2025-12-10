@@ -297,6 +297,13 @@ if test "${have_cuda}" = "yes" ; then
                 PAC_APPEND_FLAG([90a],[CUDA_SM])
                 ;;
 
+            blackwell)
+                PAC_APPEND_FLAG([100],[CUDA_SM])
+                PAC_APPEND_FLAG([100a],[CUDA_SM])
+                PAC_APPEND_FLAG([120],[CUDA_SM])
+                PAC_APPEND_FLAG([120a],[CUDA_SM])
+                ;;
+
             none)
                 ;;
 
